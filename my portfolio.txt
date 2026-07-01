@@ -1,0 +1,1 @@
+i want the hamburger menu to only be visible when it is on mobile screen size and i want the picture too to have an animation that if the site is refreshed the picture with the circle it is in will slide in from the right and i want the buttom to top button to be visible
